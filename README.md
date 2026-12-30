@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Juan Carlos Sánchez Cara
 
-<!--
-**jcsanchezdev/jcsanchezdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior SAP ABAP Developer (**6+ years in ECC**) transitioning hands-on into **ABAP Cloud, RAP, Clean Core & SAP BTP**. Based in **Granada, Spain**.
 
-Here are some ideas to get you started:
+## Certifications
+- **SAP Certified – Backend Developer – ABAP Cloud**
+- **SAP Certified – SAP Generative AI Developer**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building right now
+- Practical labs bridging classic ECC/ERP know-how with modern **CDS View Entities**, **RAP**, **OData V4 / Fiori Elements**, and **GenAI** workflows.
+- Production experience to date is in **ECC**; active labs here document hands-on upskilling and architecture experiments.
+  
+## Links
+- *[LinkedIn](https://www.linkedin.com/in/juan-carlos-sánchez-cara-3b38641b7)*
